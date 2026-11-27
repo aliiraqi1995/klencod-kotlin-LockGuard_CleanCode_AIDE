@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حارس قفل الشاشة</string>
+    <string name="stealth_active">وضع التخفي نشط</string>
+    <string name="capturing_alert">جاري التقاط صورة التسلل...</string>
+</resources>

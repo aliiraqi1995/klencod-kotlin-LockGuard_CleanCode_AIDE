@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LockGuard" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">#14B8A6</item>
+        <item name="colorPrimaryDark">#090E1A</item>
+        <item name="colorAccent">#2DD4BF</item>
+    </style>
+</resources>
